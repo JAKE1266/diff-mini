@@ -1,3 +1,5 @@
+> **已并入 [pykit](https://github.com/JAKE1266/pykit)，请使用 pykit diff-mini** — 本仓库保留为历史参考。
+
 # diff-mini
 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
